@@ -497,6 +497,21 @@ function renderHomePage() {
 
     <section class="info-grid cols-3">
       <article class="info-card fade-in">
+        <h3>회원가입 없이 바로 사용</h3>
+        <p>로그인이나 계정 생성 없이 페이지에 들어와서 곧바로 GIF를 만들 수 있어요. 처음 쓰는 분도 부담 없이 시작할 수 있습니다.</p>
+      </article>
+      <article class="info-card fade-in">
+        <h3>워터마크 없음</h3>
+        <p>완성된 결과물에 로고나 워터마크를 덧붙이지 않아서, 깔끔한 GIF를 그대로 사용할 수 있습니다.</p>
+      </article>
+      <article class="info-card fade-in">
+        <h3>사용량 제한 없는 완전 무료</h3>
+        <p>횟수 제한이나 숨은 결제 없이 자유롭게 사용하세요. 필요한 만큼 여러 번 변환해도 부담이 없습니다.</p>
+      </article>
+    </section>
+
+    <section class="info-grid cols-3">
+      <article class="info-card fade-in">
         <h3>GOGIF 소개</h3>
         <p>GOGIF는 “GIF 만들기”와 “움짤 만들기”를 빠르게 하고 싶다는 가장 단순한 필요에서 출발한 서비스입니다. 빠르게 변환하는 기능은 물론, 왜 이런 설정을 쓰는지까지 함께 설명해 처음 쓰는 사람도 흐름을 놓치지 않도록 만들었습니다.</p>
       </article>
